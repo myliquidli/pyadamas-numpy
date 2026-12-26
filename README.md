@@ -34,18 +34,20 @@ numpy/
   _signal.py       信号处理
   _random.py       随机数
   _format.py       格式化
+pyadamas.toml      包清单
+pyadamas.lock      锁文件
 test_numpy.py      与 CPython NumPy 对拍的测试脚本
 ```
 
 ## 运行验证
 
-需要先安装 PyAdamas 编译器，然后在仓库根目录执行：
+需要先安装 PyAdamas 编译器。仓库已提交 `pyadamas.toml` 与 `pyadamas.lock`，在仓库根目录直接运行：
 
 ```bash
 pyadamas run test_numpy.py
 ```
 
-脚本会在 CPython 与 PyAdamas 两个环境下分别运行，输出需逐行一致；随机数部分只比较形状。
+修改 `pyadamas.toml` 后需要重新执行 `pyadamas resolve` 更新锁文件。脚本会在 CPython 与 PyAdamas 两个环境下分别运行，输出需逐行一致；随机数部分只比较形状。
 
 ## 已知边界
 
