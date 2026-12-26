@@ -53,4 +53,4 @@ pyadamas run test_numpy.py
 
 ## 许可证
 
-Apache 2.0-NC，详见 [LICENSE](LICENSE)。
+MIT，详见 [LICENSE](LICENSE)。
