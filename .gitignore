@@ -1,0 +1,9 @@
+# 临时编译器复现脚本与问题记录
+/_c_*.py
+/_c18.py
+/_c23.py
+/compiler-issues/
+
+# 构建与缓存
+__pycache__/
+*.pyc
