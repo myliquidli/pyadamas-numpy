@@ -47,7 +47,7 @@ test_numpy.py      与 CPython NumPy 对拍的测试脚本
 pyadamas run test_numpy.py
 ```
 
-修改 `pyadamas.toml` 后需要重新执行 `pyadamas resolve` 更新锁文件。脚本会在 CPython 与 PyAdamas 两个环境下分别运行，输出需逐行一致；随机数部分只比较形状。
+修改 `pyadamas.toml` 后需要重新执行 `pyadamas resolve` 更新锁文件。清单通过 `[modules]` 声明提供 `numpy` 模块，其他项目将其作为 git 依赖引入后可以直接 `import numpy`。脚本会在 CPython 与 PyAdamas 两个环境下分别运行，输出需逐行一致；随机数部分只比较形状。
 
 ## 已知边界
 
